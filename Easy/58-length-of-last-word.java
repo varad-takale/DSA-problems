@@ -1,6 +1,6 @@
 // 58. Length of Last Word (Easy)
 // https://leetcode.com/problems/length-of-last-word/
-// Runtime: 0 ms  Memory: 41.4 MB
+// Runtime: 0 ms  Memory: 42.7 MB
 class Solution {
     public int lengthOfLastWord(String s) {
         int count = 0;
