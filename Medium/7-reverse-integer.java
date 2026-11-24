@@ -1,6 +1,6 @@
 // 7. Reverse Integer (Medium)
 // https://leetcode.com/problems/reverse-integer/
-// Runtime: 1 ms  Memory: 42.3 MB
+// Runtime: 2 ms  Memory: 42 MB
 class Solution {
     public int reverse(int x) {
 //         int num=0;
