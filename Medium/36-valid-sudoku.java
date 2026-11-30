@@ -1,36 +1,36 @@
 // 36. Valid Sudoku (Medium)
 // https://leetcode.com/problems/valid-sudoku/
-// Runtime: 1 ms  Memory: 45.7 MB
+// Runtime: 2 ms  Memory: 45.9 MB
 class Solution {
     public boolean isValidSudoku(char[][] board) {
-        int row [][] = new int [9][9];
-        int col [][] = new int [9][9];
-        int boxes [][] = new int[9][9];
+        int row[][] = new int[9][9];
+        int col[][] = new int[9][9];
+        int boxes[][] = new int[9][9];
 
-        for (int r = 0; r<9;r++){
-            for(int c =0;c<9;c++){
-                if(board[r][c] == '.'){
+        for (int r = 0; r < 9; r++) {
+            for (int c = 0; c < 9; c++) {
+                if (board[r][c] == '.') {
                     continue;
                 }
 
-                int val = board[r][c]-'1';
-                   if(row[r][val] == 1){
+                int val = board[r][c] - '1';
+                if (row[r][val] == 1) {
                     return false;
-                   }
-                   row[r][val] = 1;
+                }
+                row[r][val] = 1;
 
-                   if(col [c][val] == 1){
+                if (col[c][val] == 1) {
                     return false;
-                   }
-                   col[c][val] = 1;
+                }
+                col[c][val] = 1;
 
-                   int boxidx = 3 * (r/3) + (c/3);
+                int boxidx = 3 * (r / 3) + (c / 3);
 
-                   if(boxes[boxidx][val] == 1){
+                if (boxes[boxidx][val] == 1) {
                     return false;
-                   }
-                   boxes[boxidx][val] = 1;
-                 }
+                }
+                boxes[boxidx][val] = 1;
+            }
         }
         return true;
     }
