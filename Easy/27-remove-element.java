@@ -1,6 +1,6 @@
 // 27. Remove Element (Easy)
 // https://leetcode.com/problems/remove-element/
-// Runtime: 0 ms  Memory: 43.3 MB
+// Runtime: 0 ms  Memory: 43.2 MB
 class Solution {
     public int removeElement(int[] nums, int val) {
         int i = 0;
