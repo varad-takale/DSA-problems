@@ -1,6 +1,6 @@
 // 169. Majority Element (Easy)
 // https://leetcode.com/problems/majority-element/
-// Runtime: 7 ms  Memory: 63.1 MB
+// Runtime: 8 ms  Memory: 62.9 MB
 class Solution {
     public int majorityElement(int[] nums) {
         int n = nums.length;
