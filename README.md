@@ -5,6 +5,7 @@ _Synced automatically by LeetCode → GitHub Sync._
 | Problem | Difficulty | Language | Solution |
 |---|---|---|---|
 <!-- leetcode-github-sync:table -->
+| [326. Power of Three](https://leetcode.com/problems/power-of-three/) | Easy | java | [`Easy/326-power-of-three.java`](Easy/326-power-of-three.java) |
 | [171. Excel Sheet Column Number](https://leetcode.com/problems/excel-sheet-column-number/) | Easy | java | [`Easy/171-excel-sheet-column-number.java`](Easy/171-excel-sheet-column-number.java) |
 | [58. Length of Last Word](https://leetcode.com/problems/length-of-last-word/) | Easy | java | [`Easy/58-length-of-last-word.java`](Easy/58-length-of-last-word.java) |
 | [1319. Unique Number of Occurrences](https://leetcode.com/problems/unique-number-of-occurrences/) | Easy | java | [`Easy/1319-unique-number-of-occurrences.java`](Easy/1319-unique-number-of-occurrences.java) |
